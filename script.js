@@ -16,7 +16,7 @@ const WORDS_DB = {
         "0JTQr9CU0K8=", "0JXQm9Ca0JA=", "0JXQndCe0KI=", "0JbQkNCR0JA=", "0JbQkNCg0JA=", "0JbQldCd0JA=", "0JbQmNCb0JA=", "0JfQkNCg0K8=",
         "0JfQkNCv0KY=", "0JfQktCe0J0=", "0JfQmNCc0JA=", "0JfQnNCV0K8=", "0JfQndCQ0Jo=", "0JfQntCd0JA=", "0JfQntCd0JQ=", "0JfQntCd0KI=",
         "0JfQo9CR0KA=", "0JjQk9Cb0JA=", "0JjQk9Cg0JA=", "0JjQlNCV0K8=", "0JjQl9Cu0Jw=", "0JjQmtCg0JA=", "0JjQndCV0Jk=", "0JrQkNCU0KA=",
-        "0JrQkNCd0KI=", "0JrQkNCg0JU=", "0JrQkNCg0J8=", "0JrQkNCo0JA=", "0JrQldCa0KE=", "0JrQldCf0Jg=", "0JrQmNCS0Jg=", "0JrQmNCb0J4=",
+        "0JrQkNCd0KI=", "0JrQkNCg0JU=", "0JrQkNCg0J8=", "0JrQkNCo0JA=", "0JrQktCQ0KE=", "0JrQldCa0KE=", "0JrQldCf0Jg=", "0JrQmNCS0Jg=", "0JrQmNCb0J4=",
         "0JrQmNCd0J4=", "0JrQm9CV0Jk=", "0JrQm9CV0J0=", "0JrQm9CY0J8=", "0JrQm9Cj0JE=", "0JrQm9Cu0Kc=", "0JrQntCW0JA=", "0JrQntCX0JA=",
         "0JrQntCc0JA=", "0JrQntCd0Kw=", "0JrQntCg0JA=", "0JrQntCg0Jw=", "0JrQntCh0JA=", "0JrQntCk0JU=", "0JrQoNCQ0JE=", "0JrQoNCQ0Jk=",
         "0JrQoNCV0Jw=", "0JrQoNCe0KI=", "0JrQoNCj0JM=", "0JrQo9Cf0JU=", "0JrQo9Cg0KE=", "0JrQo9Ch0KI=", "0JvQkNCS0KA=", "0JvQkNCc0JA=",
@@ -36,7 +36,7 @@ const WORDS_DB = {
         "0KHQm9CV0JQ=", "0KHQm9Ce0J0=", "0KHQnNCV0KU=", "0KHQndCV0JM=", "0KHQntCS0JA=", "0KHQntCU0JA=", "0KHQntCb0Kw=", "0KHQntCg0KI=",
         "0KHQntCj0KE=", "0KHQn9Ce0KA=", "0KHQotCY0KU=", "0KHQotCe0Js=", "0KHQotCj0Js=", "0KHQotCr0JQ=", "0KHQo9Co0JA=", "0KHQp9CV0KI=",
         "0KLQkNCd0Jo=", "0KLQkNCg0JA=", "0KLQldCb0J4=", "0KLQldCc0JA=", "0KLQldCd0Kw=", "0KLQldCh0KI=", "0KLQldCi0K8=", "0KLQldCp0JA=",
-        "0KLQmNCT0KA=", "0KLQmNCh0Jo=", "0KLQntCb0Jo=", "0KLQntCg0KI=", "0KLQoNCV0Jo=", "0KLQoNCe0KE=", "0KLQoNCj0JQ=", "0KPQk9Ce0Js=",
+        "0KLQmNCT0KA=", "0KLQmNCd0JA=", "0KLQntCb0Jo=", "0KLQntCg0KI=", "0KLQoNCV0Jo=", "0KLQoNCe0KE=", "0KLQoNCj0JQ=", "0KPQk9Ce0Js=",
         "0KPQlNCQ0JI=", "0KPQlNCQ0KA=", "0KPQltCY0J0=", "0KPQl9CU0JA=", "0KPQl9CV0Js=", "0KPQl9Ce0KA=", "0KPQmtCe0Js=", "0KPQm9CV0Jk=",
         "0KPQm9Ce0JI=", "0KPQn9Ce0KA=", "0KPQoNCd0JA=", "0KPQoNCe0Jo=", "0KPQotCV0KE=", "0KPQotCa0JA=", "0KPQotCg0J4=", "0KPQotCu0JM=",
         "0KPQpdCe0JQ=", "0KTQkNCX0JA=", "0KTQkNCZ0Js=", "0KTQkNCa0KI=", "0KTQkNCg0JA=", "0KTQkNCg0Kg=", "0KTQm9CQ0JM=", "0KTQm9Ce0KI=",
@@ -62,7 +62,7 @@ const WORDS_DB = {
         "0JfQkNCa0JDQog==", "0JfQkNCa0J7QnQ==", "0JfQkNCc0J7Qmg==", "0JfQkNCf0JDQpQ==", "0JfQkNCn0JXQog==", "0JfQktCV0J3Qng==", "0JfQldCR0KDQkA==", "0JfQldCc0JvQrw==",
         "0JfQldCg0J3Qng==", "0JjQk9Cg0J7Qmg==", "0JjQlNCV0JDQmw==", "0JjQmtCe0J3QkA==", "0JjQndCW0JjQoA==", "0JjQodCa0KDQkA==", "0JrQkNCR0JDQnQ==", "0JrQkNCX0J3QkA==",
         "0JrQkNCb0JDQpw==", "0JrQkNCc0JjQnQ==", "0JrQkNCd0JDQmw==", "0JrQkNCf0JvQrw==", "0JrQkNCg0KLQkA==", "0JrQkNCh0JrQkA==", "0JrQkNCh0KHQkA==", "0JrQkNCi0JXQoA==",
-        "0JrQkNCi0J7Qmg==", "0JrQktCQ0KHQoQ==", "0JrQldCR0JDQkQ==", "0JrQldCf0JrQkA==", "0JrQldCk0JjQoA==", "0JrQmNCh0KLQrA==", "0JrQmNCo0JrQkA==", "0JrQm9CQ0KHQoQ==",
+        "0JrQkNCi0J7Qmg==", "0JrQktCQ0KDQpg==", "0JrQldCR0JDQkQ==", "0JrQldCf0JrQkA==", "0JrQldCk0JjQoA==", "0JrQmNCh0KLQrA==", "0JrQmNCo0JrQkA==", "0JrQm9CQ0KHQoQ==",
         "0JrQndCY0JPQkA==", "0JrQntCS0JXQoA==", "0JrQntCb0JHQkA==", "0JrQntCc0JDQoA==", "0JrQntCc0J7QlA==", "0JrQntCd0KPQoQ==", "0JrQntCf0JjQrw==", "0JrQntCf0KzQlQ==",
         "0JrQntCg0JzQkA==", "0JrQntCh0KLQrA==", "0JrQntCi0JXQmw==", "0JrQntCk0KLQkA==", "0JrQntCo0JrQkA==", "0JrQoNCe0JLQrA==", "0JrQoNCr0JvQng==", "0JrQoNCr0KjQkA==",
         "0JrQo9CR0JjQmg==", "0JrQo9CR0J7Qmg==", "0JrQo9Ca0JvQkA==", "0JrQo9Cl0J3Qrw==", "0JvQkNCS0JrQkA==", "0JvQkNCU0KzQrw==", "0JvQkNCX0JXQoA==", "0JvQkNCc0J/QkA==",
@@ -94,7 +94,7 @@ const WORDS_DB = {
         "0KHQotCQ0JvQrA==", "0KHQotCQ0KDQog==", "0KHQotCV0J3QkA==", "0KHQotCV0J3QlA==", "0KHQotCV0J/QrA==", "0KHQotCe0JvQkQ==", "0KHQotCe0J/QkA==", "0KHQotCg0JDQpQ==",
         "0KHQo9CU0JDQmg==", "0KHQo9CU0KzQrw==", "0KHQo9Cc0JrQkA==", "0KHQo9Co0JrQkA==", "0KHQpNCV0KDQkA==", "0KHQpdCV0JzQkA==", "0KLQkNCR0JDQmg==", "0KLQkNCR0JvQng==",
         "0KLQkNCX0JjQmg==", "0KLQkNCZ0J3QkA==", "0KLQkNCa0KHQmA==", "0KLQkNCb0J7QnQ==", "0KLQkNCd0JXQpg==", "0KLQkNCf0JrQmA==", "0KLQkNCg0JjQpA==", "0KLQldCQ0KLQoA==",
-        "0KLQldCa0KHQog==", "0KLQldCc0J/Qng==", "0KLQldCf0JvQng==", "0KLQldCg0JXQnA==", "0KLQldCg0JrQkA==", "0KLQmNCg0JDQlg==", "0KLQmtCQ0J3QrA==", "0KLQntCS0JDQoA==",
+        "0KLQldCa0KHQog==", "0KLQldCd0J7QoA==", "0KLQldCf0JvQng==", "0KLQldCg0JXQnA==", "0KLQldCg0JrQkA==", "0KLQmNCg0JDQlg==", "0KLQmtCQ0J3QrA==", "0KLQntCS0JDQoA==",
         "0KLQntCc0JDQog==", "0KLQntCd0J3QkA==", "0KLQntCf0J7QoA==", "0KLQntCn0JrQkA==", "0KLQoNCQ0JLQkA==", "0KLQoNCQ0JrQog==", "0KLQoNCV0KLQrA==", "0KLQoNCe0J/QkA==",
         "0KLQoNCj0JHQkA==", "0KLQo9Cc0JDQnQ==", "0KLQo9Cc0JHQkA==", "0KLQo9Cf0JjQmg==", "0KLQo9Ck0JvQmA==", "0KLQq9Ca0JLQkA==", "0KLQrtCR0JjQmg==", "0KPQk9Ce0JvQrA==",
         "0KPQmtCg0J7Qnw==", "0KPQmtCh0KPQoQ==", "0KPQm9CY0KbQkA==", "0KPQodCf0JXQpQ==", "0KTQkNCa0JXQmw==", "0KTQkNCd0JDQog==", "0KTQmNCX0JjQmg==", "0KTQmNCa0KPQoQ==",
@@ -153,7 +153,7 @@ const WORDS_DB = {
         "0KHQotCg0JDQndCQ", "0KHQotCg0JDQo9Ch", "0KHQotCg0JXQm9CQ", "0KHQotCg0J7QmtCQ", "0KHQotCg0KPQndCQ", "0KHQo9CU0KzQkdCQ", "0KHQo9Cl0JDQoNCs", "0KHQq9Cg0J3QmNCa",
         "0KLQkNCZ0KTQo9Cd", "0KLQkNCb0JDQndCi", "0KLQkNCd0KbQntCg", "0KLQktCe0KDQntCT", "0KLQldCb0JXQk9CQ", "0KLQldCd0J3QmNCh", "0KLQldCe0KDQmNCv", "0KLQldCg0JzQntCh",
         "0KLQmNCo0JjQndCQ", "0KLQntCa0JDQoNCs", "0KLQntCf0J7Qm9Cs", "0KLQntCg0KjQldCg", "0KLQntCh0KLQldCg", "0KLQoNCQ0KHQodCQ", "0KLQoNCV0J3QldCg", "0KLQoNCe0J/QmNCa",
-        "0KLQoNCj0JHQmtCQ", "0KLQo9CQ0JvQldCi", "0KLQo9Cd0J3QldCb", "0KLQo9Cg0JjQodCi", "0KLQo9Cg0J3QmNCa", "0KLQo9Cg0J3QmNCg", "0KLQq9Ch0K/Qp9CQ", "0KLQrtCb0JXQndCs",
+        "0KLQoNCj0JHQmtCQ", "0KLQo9CQ0JvQldCi", "0KLQo9Cg0JjQodCi", "0KLQo9Cg0J3QmNCa", "0KLQo9Cg0J3QmNCg", "0KLQq9Ch0K/Qp9CQ", "0KLQrtCb0JXQndCs",
         "0KPQkdCe0KDQmtCQ", "0KPQk9Ce0JvQntCa", "0KPQm9CY0KLQmtCQ", "0KPQm9Cr0JHQmtCQ", "0KPQnNCd0JjQptCQ", "0KPQn9Cg0K/QltCs", "0KPQoNCQ0JPQkNCd", "0KPQoNCe0JbQkNCZ",
         "0KPQodCY0JvQmNCV", "0KPQp9CV0J3QmNCa", "0KTQkNCg0KLQo9Ca", "0KTQkNCg0KTQntCg", "0KTQkNCh0J7Qm9Cs", "0KTQmNCQ0KHQmtCe", "0KTQmNCT0KPQoNCQ", "0KTQmNCX0JjQmtCQ",
         "0KTQmNCb0JjQkNCb", "0KTQmNCb0KzQotCg", "0KTQm9CQ0JrQntCd", "0KTQm9CV0JnQotCQ", "0KTQm9CV0KjQmtCQ", "0KTQntCd0JDQoNCs", "0KTQntCd0KLQkNCd", "0KTQntCg0JXQm9Cs",
@@ -197,7 +197,7 @@ const WORDS_DB = {
         "0KHQotCe0JvQmNCm0JA=", "0KHQotCe0KDQntCd0JA=", "0KHQotCe0K/QndCa0JA=", "0KHQotCg0JjQltCa0JA=", "0KHQotCg0J7QmdCa0JA=", "0KHQotCj0JTQldCd0KI=", "0KHQotCj0J/QldCd0Kw=", "0KHQo9CR0JHQntCi0JA=",
         "0KHQo9CS0JXQndCY0KA=", "0KHQo9Cc0JXQoNCa0Jg=", "0KHQo9Cl0JDQoNCY0Jo=", "0KHQp9CQ0KHQotCs0JU=", "0KHQrtCg0J/QoNCY0Jc=", "0KLQkNCR0JvQmNCm0JA=", "0KLQkNCR0KPQoNCV0KI=", "0KLQkNCc0J7QltCd0K8=",
         "0KLQkNCd0JrQmNCh0KI=", "0KLQkNCg0JXQm9Ca0JA=", "0KLQldCb0JXQltCa0JA=", "0KLQldCb0JXQndCe0Jo=", "0KLQldCb0JXQpNCe0J0=", "0KLQldCf0JvQmNCm0JA=", "0KLQldCg0JDQn9CY0K8=", "0KLQldCi0KDQkNCU0Kw=",
-        "0KLQldCl0J3QmNCa0JA=", "0KLQoNCQ0JrQotCe0KA=", "0KLQoNCQ0JzQktCQ0Jk=", "0KLQoNCY0JHQo9Cd0JA=", "0KLQoNCe0KLQo9CQ0KA=", "0KLQrtCb0KzQn9CQ0J0=", "0KPQkdCe0KDQqdCY0Jo=", "0KPQodCb0J7QktCY0JU=",
+        "0KLQldCl0J3QmNCa0JA=", "0KLQoNCQ0JrQotCe0KA=", "0KLQoNCQ0JzQktCQ0Jk=", "0KLQoNCY0JHQo9Cd0JA=", "0KLQoNCe0KLQo9CQ0KA=", "0KLQo9Cd0J3QldCb0Kw=", "0KLQrtCb0KzQn9CQ0J0=", "0KPQkdCe0KDQqdCY0Jo=", "0KPQodCb0J7QktCY0JU=",
         "0KPQp9CV0JHQndCY0Jo=", "0KPQp9CY0KLQldCb0Kw=", "0KTQkNCR0KDQmNCa0JA=", "0KTQldCS0KDQkNCb0Kw=", "0KTQldCd0J7QnNCV0J0=", "0KTQmNCT0KPQoNCa0JA=", "0KTQntCd0JDQoNCY0Jo=", "0KXQntCX0K/QmdCa0JA=",
         "0KbQkNCg0JXQktCd0JA=", "0KbQldCg0JrQntCS0Kw=", "0KbQmNCg0JrQo9Cb0Kw=", "0KfQkNCh0KLQntCi0JA=", "0KfQldCb0J7QktCV0Jo=", "0KfQldCc0J7QlNCQ0J0=", "0KfQldCc0J/QmNCe0J0=", "0KfQldCg0JXQqNCd0K8=",
         "0KfQldCg0J3QmNCa0JA=", "0KfQldCi0JLQldCg0JM=", "0KjQkNCc0J/Qo9Cd0Kw=", "0KjQkNCl0JzQkNCi0Ks=", "0KjQntCa0J7Qm9CQ0JQ=", "0K3QmtCX0JDQnNCV0J0=", "0K3QmtCh0J/QldCg0KI=", "0K3Qm9CV0JzQldCd0KI=",
@@ -257,10 +257,42 @@ const toggle = (id, visible) => $(id)?.classList.toggle("hidden", !visible);
 const setText = (id, text) => { const el = $(id); if (el) el.textContent = text; };
 const tile = (r, c) => $(`tile-${r}-${c}`);
 const getStreak = () => +(localStorage.getItem("wordle_streak") || 0);
-const updateScore = () => setText("best-score", getStreak());
+const getStats = () => {
+    const saved = JSON.parse(localStorage.getItem("wordle_stats") || "{}");
+    return { played: saved.played || 0, wins: saved.wins || 0, best: Math.max(saved.best || 0, getStreak()) };
+};
+const updateScore = () => {
+    const { played, wins, best } = getStats();
+    setText("current-streak", getStreak());
+    setText("best-score", best);
+    setText("games-played", played);
+    setText("win-rate", played ? `${Math.round(wins / played * 100)}%` : "0%");
+};
+
+// Записывает итог партии в серию и статистику
+function saveResult(win) {
+    const stats = getStats();
+    const streak = win ? getStreak() + 1 : 0;
+    stats.played++;
+    if (win) stats.wins++;
+    stats.best = Math.max(stats.best, streak);
+    localStorage.setItem("wordle_streak", streak);
+    localStorage.setItem("wordle_stats", JSON.stringify(stats));
+    localStorage.removeItem("wordle_active");
+}
+
+// Брошенная после первой попытки партия считается проигрышем
+const forfeit = () => { if (localStorage.getItem("wordle_active")) saveResult(false); };
+const confirmLeave = () => over || !used.size || confirm("Партия будет засчитана как проигрыш. Выйти?");
 
 let len = 5, target = "", row = 0, cur = [], over = false;
+let busy = false;       // true, пока переворачиваются плитки
+let timers = [];        // отложенные действия текущей игры
+let attempts = [];       // цвета попыток для кнопки «Поделиться»
 const used = new Set(); // слова, уже введённые в этой игре
+
+const later = (fn, ms) => timers.push(setTimeout(fn, ms));
+const clearTimers = () => { timers.forEach(clearTimeout); timers = []; };
 
 document.addEventListener("DOMContentLoaded", () => {
     const lenBtns = document.querySelectorAll(".len-btn");
@@ -274,26 +306,36 @@ document.addEventListener("DOMContentLoaded", () => {
         toggle("game-screen", true);
         initGame();
     });
-    $("menu-btn")?.addEventListener("click", toMenu);
+    $("menu-btn")?.addEventListener("click", () => { if (confirmLeave()) toMenu(); });
     $("modal-menu-btn")?.addEventListener("click", toMenu);
-    $("restart-btn")?.addEventListener("click", initGame);
+    $("restart-btn")?.addEventListener("click", () => { if (confirmLeave()) initGame(); });
     $("modal-restart-btn")?.addEventListener("click", initGame);
+    $("share-btn")?.addEventListener("click", share);
 
     document.addEventListener("click", e => {
         const key = e.target.closest(".key");
         if (key) press(key.textContent);
     });
     document.addEventListener("keydown", e => {
+        // не мешаем сочетаниям клавиш и не печатаем в меню или после конца игры
+        if (e.ctrlKey || e.metaKey || e.altKey || over || $("game-screen").classList.contains("hidden")) return;
         const k = e.key === "Enter" ? "ENTER"
                 : e.key === "Backspace" ? "⌫"
                 : e.key.toUpperCase().replace("Ё", "Е");
-        if (k === "ENTER" || k === "⌫" || /^[А-Я]$/.test(k)) press(k);
+        if (k === "ENTER" || k === "⌫" || /^[А-Я]$/.test(k)) {
+            e.preventDefault(); // чтобы Enter не «нажимал» кнопку, выбранную мышкой
+            press(k);
+        }
     });
 
+    forfeit();
     updateScore();
 });
 
 function toMenu() {
+    forfeit();
+    clearTimers();
+    over = true;
     hideModal();
     toggle("game-screen", false);
     toggle("main-menu", true);
@@ -301,6 +343,10 @@ function toMenu() {
 }
 
 function initGame() {
+    forfeit();
+    clearTimers();
+    busy = false; attempts = [];
+    $("toast-container").innerHTML = "";
     const list = WORDS_DB[len];
     target = decode(list[Math.floor(Math.random() * list.length)]);
     row = 0; cur = []; over = false;
@@ -309,6 +355,7 @@ function initGame() {
     setText("game-title", `WORDLE (${len} БУКВ)`);
 
     const fontSize = len > 7 ? "16px" : len > 5 ? "20px" : "24px";
+    $("board").style.setProperty("--len", len);
     $("board").innerHTML = Array.from({ length: 6 }, (_, r) =>
         `<div class="board-row" id="board-row-${r}" style="grid-template-columns:repeat(${len},1fr)">` +
         Array.from({ length: len }, (_, c) =>
@@ -322,7 +369,7 @@ function initGame() {
 }
 
 function press(k) {
-    if (over) return;
+    if (over || busy) return;
     if (k === "⌫") {
         if (!cur.length) return;
         const t = tile(row, cur.length - 1);
@@ -352,6 +399,7 @@ function checkWord() {
     if (used.has(guess)) return reject("Вы уже вводили это слово!");
     if (!WORDS_DB[len].includes(encode(guess))) return reject("Нет такого слова в базе!");
     used.add(guess);
+    busy = true;
 
     // 1-й проход — точные совпадения, 2-й — буквы не на своём месте
     const left = [...target];
@@ -361,8 +409,15 @@ function checkWord() {
         if (status[i] !== "correct" && j >= 0) { status[i] = "present"; left[j] = null; }
     });
 
+    // результат сохраняем сразу, чтобы он не потерялся во время анимации
+    const win = guess === target;
+    const last = win || row === 5;
+    attempts.push(status);
+    if (last) saveResult(win);
+    else localStorage.setItem("wordle_active", "1");
+
     const r = row;
-    [...guess].forEach((ch, i) => setTimeout(() => {
+    [...guess].forEach((ch, i) => later(() => {
         tile(r, i).classList.add("flip", status[i]);
         const key = $(`key-${ch}`);
         if (!key) return;
@@ -370,11 +425,10 @@ function checkWord() {
         if (RANK[status[i]] > (RANK[old] || 0)) key.className = `key ${status[i]}`;
     }, i * 200));
 
-    setTimeout(() => {
-        const win = guess === target;
-        if (win || row === 5) {
+    later(() => {
+        busy = false;
+        if (last) {
             over = true;
-            localStorage.setItem("wordle_streak", win ? getStreak() + 1 : 0);
             showModal(win);
         } else {
             row++;
@@ -396,6 +450,17 @@ function showModal(win) {
 }
 
 const hideModal = () => toggle("game-modal", false);
+
+function share() {
+    const icons = { correct: "🟩", present: "🟨", absent: "⬛" };
+    const won = attempts.at(-1)?.every(x => x === "correct");
+    const grid = attempts.map(line => line.map(x => icons[x]).join("")).join("\n");
+    const text = `Wordle (букв: ${len}) ${won ? attempts.length : "X"}/6\n${grid}\n${location.href}`;
+    Promise.resolve()
+        .then(() => navigator.clipboard.writeText(text))
+        .then(() => showToast("Результат скопирован!"))
+        .catch(() => prompt("Скопируйте результат:", text));
+}
 
 function showToast(message) {
     const el = document.createElement("div");
