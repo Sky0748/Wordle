@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordle Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+    <div id="main-menu" class="screen">
+        <div class="menu-card">
+            <h1>WORDLE</h1>
+            <p class="subtitle">Угадай слово от 4 до 10 букв</p>
+            
+            <div class="menu-section">
+                <label>Количество букв в слове:</label>
+                <div class="length-selector">
+                    <button class="len-btn" data-len="4">4</button>
+                    <button class="len-btn active" data-len="5">5</button>
+                    <button class="len-btn" data-len="6">6</button>
+                    <button class="len-btn" data-len="7">7</button>
+                    <button class="len-btn" data-len="8">8</button>
+                    <button class="len-btn" data-len="9">9</button>
+                    <button class="len-btn" data-len="10">10</button>
+                </div>
+            </div>
+
+            <div class="stats-box">
+                <span>🔥 Серия побед: <strong id="best-score">0</strong></span>
+            </div>
+
+            <button id="start-btn" class="primary-btn">ИГРАТЬ</button>
+        </div>
+    </div>
+
+    
+    <div id="game-screen" class="screen hidden">
+        <header>
+            <button id="menu-btn" title="В меню">🏠</button>
+            <h1 id="game-title">WORDLE</h1>
+            <button id="restart-btn" title="Новая игра">🔄</button>
+        </header>
+
+        <div id="toast-container"></div>
+
+       
+        <div id="board"></div>
+
+       
+        <div id="keyboard">
+            <div class="keyboard-row" id="kb-row-1"></div>
+            <div class="keyboard-row" id="kb-row-2"></div>
+            <div class="keyboard-row" id="kb-row-3"></div>
+        </div>
+    </div>
+
+    
+    <div id="game-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2 id="modal-title">Результат</h2>
+            <p id="modal-status"></p>
+            <div class="modal-word-info">
+                Загаданное слово: <strong id="modal-word">---</strong>
+            </div>
+            <p id="modal-attempts"></p>
+            <button id="modal-restart-btn">Играть снова </button>
+            <button id="modal-menu-btn" class="secondary-btn">В главное меню</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
